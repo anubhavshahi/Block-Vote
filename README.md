@@ -72,11 +72,12 @@ lib/
     └── candidate_card.dart             # Unused alternate candidate voting card widget
 ```
 
----
+---\
+## the product comments!
 
 ## 🔗 Hash-Chain Architecture & Known Limitations
 
-### 1. The Block Structure
+### 1. The Block Structure (refer for details)
 Each vote recorded in `VoteScreen` creates a `BlockModel`:
 ```dart
 class BlockModel {
