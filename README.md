@@ -77,7 +77,7 @@ lib/
 
 ## 🔗 Hash-Chain Architecture & Known Limitations
 
-### 1. The Block Structure (refer for details)
+### 1. The Block Structure (refer for details below)
 Each vote recorded in `VoteScreen` creates a `BlockModel`:
 ```dart
 class BlockModel {
